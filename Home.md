@@ -1,1 +1,1 @@
-[week1]()
+[week1](https://github.com/ray9016/wp109b/wiki/week1.md)
