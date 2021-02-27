@@ -1,7 +1,7 @@
 #第一周學習筆記
 ---
 
-、、<!DOCTYPE html>
+``<!DOCTYPE html>
 <html>
 <body>
 
@@ -10,4 +10,4 @@
 <p>My first paragraph.</p>
 <p><a href="https://www.w3schools.com/html/html_basic.asp">This is a link</a></p>
 </body>
-、、</html>
+``</html>
