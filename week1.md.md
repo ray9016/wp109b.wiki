@@ -11,7 +11,7 @@ git push origin main
 
 ##HTML
 
-``<!DOCTYPE html>
+```<!DOCTYPE html>
 <html>
 <body>
 
@@ -21,7 +21,7 @@ git push origin main
 <p><a href="https://www.w3schools.com/html/html_basic.asp">This is a link</a></p>
 </body>
 </html>
-``
+```
 
 ##Mark down
 
