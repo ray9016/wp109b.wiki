@@ -1,6 +1,12 @@
 #第一周學習筆記
 ---
 
+##Git
+
+git add -A
+git commit - m "add week1 folder"
+git push origin main
+
 ##HTML
 
 ``<!DOCTYPE html>
